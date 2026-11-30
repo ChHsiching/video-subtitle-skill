@@ -33,7 +33,7 @@ The pipeline, the translation step, the ASR quality gates, and all command detai
 
 ## Tests
 
-Run `pip install video-cook pytest && python -m pytest tests -q`. The test reads every `cook` command the skill documents and checks it against the installed CLI, so a command the skill names but cook lacks fails here instead of mid-run. CI runs it on every pull request. A change that names a command from an unreleased cook fails CI until that cook is published, so merge cook first and the skill second.
+Run `pip install video-cook pytest && python -m pytest tests -q`. The test reads every `cook` command the skill documents and checks it against the installed CLI. A command that the skill names and cook lacks fails in this test instead of mid-run. CI runs it on every pull request. A change that names a command from an unreleased cook fails CI until that cook is published. Merge cook first and the skill second.
 
 ## License
 

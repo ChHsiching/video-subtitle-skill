@@ -1,10 +1,11 @@
 """Every `cook …` command the skill documents exists in the cook CLI.
 
 The skills hand all deterministic work to cook. When a document names a
-command the CLI lacks, the agent finds out mid-run and reaches into the
-package for a script instead (make-zh, make-full-srt and dub scan-reference
-were each named in a skill and each missing). This test reads the documents
-the way an agent does and asks the installed cook.
+command the CLI lacks, the agent finds out mid-run. It then runs a packaged
+script directly instead. make-zh, make-full-srt and dub scan-reference were
+each named in a skill, and each was missing. This test reads the documents
+the way an agent does and checks each command against the installed cook
+CLI.
 
 Run: pip install video-cook pytest && python -m pytest tests -q
 """
